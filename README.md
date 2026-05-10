@@ -55,8 +55,7 @@ The project includes:
 
 
 ## 📂 Project Structure
-
-```bash
+```text
 diabetes-disease-detection/
 │
 ├── data/
@@ -64,10 +63,14 @@ diabetes-disease-detection/
 ├── models/
 ├── notebooks/
 ├── src/
+│   └── main.py
 │
+├── app.py
 ├── requirements.txt
 ├── README.md
+├── LICENSE
 └── .gitignore
+```
 
 ## ⚙️ Installation
 
